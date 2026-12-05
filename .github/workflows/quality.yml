@@ -17,12 +17,27 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: SpillwaveSolutions/okf-plugin
-          ref: v0.3.2
+          ref: v0.8.5
           path: okf-plugin
+      # okf-graph.py finds sibling schema packs next to okf-plugin. PKC owns
+      # `Reference`; second-brain-core owns the `WriteEvent` journal type.
+      - name: Checkout PKC schema pack
+        uses: actions/checkout@v4
+        with:
+          repository: SpillwaveSolutions/project-knowledge-capture
+          ref: v0.10.2
+          path: project-knowledge-capture
+      - name: Checkout second-brain-core schema pack
+        uses: actions/checkout@v4
+        with:
+          repository: SpillwaveSolutions/second-brain-core
+          ref: v0.3.8
+          path: second-brain-core
       - name: Unit and integration tests
         working-directory: okf-agent-graph
         env:
           OKF_GRAPH: ${{ github.workspace }}/okf-plugin/scripts/okf-graph.py
+          OKF_SCHEMA_DIRS: ${{ github.workspace }}/second-brain-core/schemas/okf-concepts
         run: python3 -m unittest discover -s tests -p 'test_*.py' -v
       - name: AGER sample is strict-valid
         working-directory: okf-agent-graph
