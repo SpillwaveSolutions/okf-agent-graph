@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **CI tests against current okf-plugin.** `quality.yml` pinned okf-plugin
+  v0.3.2, which predates AGER schema merging and `x-impact`. It now pins
+  v0.8.5 and checks out the PKC (v0.10.2, owns `Reference`) and
+  second-brain-core (v0.3.8, owns `WriteEvent`) schema packs, so strict
+  validation sees every type the sample and the `ager-init` bundle use.
+
 ## 0.8.1 — 2026-08-27
 
 - **Nested `--out` links** ([#16](https://github.com/SpillwaveSolutions/okf-agent-graph/issues/16)).
