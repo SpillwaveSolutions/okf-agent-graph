@@ -20,9 +20,9 @@ Grok Build / multi-agent host conventions (dual-host with Claude plugins).
 <!-- worklog:policy:start -->
 ## Work tracking policy
 
-- Capture every approved plan with `bin/worklog plan-capture` before implementation.
-- Record discovered work with `bin/worklog add --unplanned --discovered-during <item>` before doing it.
-- Never hand-edit `.work/*.jsonl` or `docs/roadmap.md`; use `bin/worklog` and `bin/worklog roadmap-render`.
+- Capture every approved plan with `bin/wiki-ticket/worklog plan-capture` before implementation.
+- Record discovered work with `bin/wiki-ticket/worklog add --unplanned --discovered-during <item>` before doing it.
+- Never hand-edit `.work/*.jsonl` or `docs/roadmap.md`; use `bin/wiki-ticket/worklog` and `bin/wiki-ticket/worklog roadmap-render`.
 - Commit worklog events and the regenerated roadmap together.
 - Use one assistant session per working directory; create a separate worktree for concurrent sessions.
 <!-- worklog:policy:end -->
