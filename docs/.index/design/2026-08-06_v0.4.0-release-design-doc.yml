@@ -1,5 +1,6 @@
 canonical_key: design/2026-08-06_v0.4.0-release-design-doc
 doc_type: design
+git_hash: f86de180e292cdf910c7df0508b52e5a5133d680
 release: v0.4.0
 slug: 2026-08-06_v0.4.0-release_design_doc
 title: OKF Agent Graph architecture design

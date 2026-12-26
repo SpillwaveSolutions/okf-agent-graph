@@ -1,5 +1,5 @@
 {
- "git_hash": "6118b4e",
+ "git_hash": "e62638c",
  "pages": [
   {
    "frozen": false,
@@ -45,7 +45,7 @@
    "frozen": false,
    "page_name": "Index-Traceability",
    "render": "as-is",
-   "render_hash": "6ad11fd7f217",
+   "render_hash": "1f5b91bcbb78",
    "source": "docs/.index/rendered/traceability.md",
    "title": "Traceability Index",
    "truth_state": "current",
@@ -242,11 +242,21 @@
    "wiki_key": "item/01M0T3YW55CXRNSMNPRB4NXNR1"
   },
   {
-   "banner": "> **Snapshot** of release v0.4.0 (2026-08-06) \u2014 frozen record. The current version is [[Code-Walkthrough]].",
+   "frozen": false,
+   "page_name": "Ticket-01MAST0VW00YD2SJ4MBPDNRYWX",
+   "render": "as-is",
+   "render_hash": "8bf5165353d5",
+   "source": "docs/.index/rendered/tickets/01MAST0VW00YD2SJ4MBPDNRYWX.md",
+   "title": "Upgrade the work log scripts from 0.22.0 to 0.25.3",
+   "truth_state": "done",
+   "wiki_key": "item/01MAST0VW00YD2SJ4MBPDNRYWX"
+  },
+  {
+   "banner": "> **Snapshot** of release v0.4.0 (2026-08-06) : frozen record. The current version is [[Code-Walkthrough]].",
    "frozen": true,
    "page_name": "Code-Walkthrough-2026-08-06_v0.4.0-release",
    "render": "doc+banner",
-   "render_hash": "2288530025c9",
+   "render_hash": "a0a16de460b7",
    "source": "docs/designs/2026-08-06_v0.4.0-release_code_walkthrough.md",
    "source_hash": "5f8dac392cf9",
    "title": "OKF Agent Graph code walkthrough",
@@ -254,11 +264,11 @@
    "wiki_key": "design/2026-08-06_v0.4.0-release-code-walkthrough"
   },
   {
-   "banner": "> **Snapshot** of release v0.4.0 (2026-08-06) \u2014 frozen record. The current version is [[Design-Doc]].",
+   "banner": "> **Snapshot** of release v0.4.0 (2026-08-06) : frozen record. The current version is [[Design-Doc]].",
    "frozen": true,
    "page_name": "Design-Doc-2026-08-06_v0.4.0-release",
    "render": "doc+banner",
-   "render_hash": "0e58ea117fea",
+   "render_hash": "b921decfe03b",
    "source": "docs/designs/2026-08-06_v0.4.0-release_design_doc.md",
    "source_hash": "dcf467dde1a6",
    "title": "OKF Agent Graph architecture design",
@@ -266,11 +276,11 @@
    "wiki_key": "design/2026-08-06_v0.4.0-release-design-doc"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-08-06T18:54:00Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-08-06T18:54:00Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Code-Walkthrough",
    "render": "doc+banner",
-   "render_hash": "6cd29b7aedd4",
+   "render_hash": "f38548cea528",
    "source": "docs/designs/current_code_walkthrough.md",
    "source_hash": "5956eb6e15a0",
    "title": "OKF Agent Graph code walkthrough",
@@ -278,11 +288,11 @@
    "wiki_key": "design/current-code-walkthrough"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-08-06T18:54:00Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-08-06T18:54:00Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Design-Doc",
    "render": "doc+banner",
-   "render_hash": "45000548a765",
+   "render_hash": "3fbccc6978ee",
    "source": "docs/designs/current_design_doc.md",
    "source_hash": "ce3410936184",
    "title": "OKF Agent Graph architecture design",
@@ -290,11 +300,11 @@
    "wiki_key": "design/current-design-doc"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "CLI-Reference",
    "render": "doc+banner",
-   "render_hash": "ff265849ea79",
+   "render_hash": "81a690be9000",
    "source": "docs/user_guide/cli-reference.md",
    "source_hash": "5c6884fb20b2",
    "title": "CLI Reference",
@@ -302,11 +312,11 @@
    "wiki_key": "guide/cli-reference"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Noun-ownership-migration-(AGER)",
    "render": "doc+banner",
-   "render_hash": "578ade9e1162",
+   "render_hash": "4f8b7ef2947d",
    "source": "docs/user_guide/noun-ownership-migration.md",
    "source_hash": "32bfa8d94a86",
    "title": "Noun-ownership migration (AGER)",
@@ -314,11 +324,11 @@
    "wiki_key": "guide/noun-ownership-migration"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Plugin-Guide",
    "render": "doc+banner",
-   "render_hash": "79fe9378feb8",
+   "render_hash": "58005ffab945",
    "source": "docs/user_guide/plugin-guide.md",
    "source_hash": "2656cff52a89",
    "title": "Plugin Guide",
@@ -326,11 +336,11 @@
    "wiki_key": "guide/plugin-guide"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "User-Guide",
    "render": "doc+banner",
-   "render_hash": "65a4f9bedfc8",
+   "render_hash": "f58dc683ae93",
    "source": "docs/user_guide/user-guide.md",
    "source_hash": "0278be9a5344",
    "title": "User Guide",
@@ -338,11 +348,11 @@
    "wiki_key": "guide/user-guide"
   },
   {
-   "banner": "> **Current** \u2014 completed plan; plans are frozen once written, a changed design gets a new plan.",
+   "banner": "> **Current** : completed plan; plans are frozen once written, a changed design gets a new plan.",
    "frozen": true,
    "page_name": "Plan-v0-4-0-quality-foundation",
    "render": "doc+banner",
-   "render_hash": "cdeab985dbc1",
+   "render_hash": "796678ac3f98",
    "source": "docs/plans/2026-08-05-v0-4-0-quality-foundation.md",
    "source_hash": "0a8962a7ea44",
    "title": "v0.4.0 Quality Foundation",
@@ -350,11 +360,11 @@
    "wiki_key": "plan/2026-08-05-v0-4-0-quality-foundation"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version; regenerated at 2026-08-24T15:55:50Z. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version; regenerated at 2026-12-26T18:32:45Z. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "Roadmap",
    "render": "doc+banner",
-   "render_hash": "766ca41545f3",
+   "render_hash": "036cfdf3a7db",
    "source": "docs/roadmap.md",
    "source_hash": "c668009525f1",
    "title": "Roadmap",
@@ -362,11 +372,11 @@
    "wiki_key": "roadmap"
   },
   {
-   "banner": "> **Snapshot** of release v0.4.0 (2026-08-06) \u2014 frozen record. The current version is [[Roadmap]].",
+   "banner": "> **Snapshot** of release v0.4.0 (2026-08-06) : frozen record. The current version is [[Roadmap]].",
    "frozen": true,
    "page_name": "Roadmap-2026-08-06_v0.4.0-release",
    "render": "doc+banner",
-   "render_hash": "3d7ad342c7c7",
+   "render_hash": "1753763644a0",
    "source": "docs/roadmap/2026-08-06_v0.4.0-release.md",
    "source_hash": "5a3de0616b8f",
    "title": "Roadmap",
@@ -374,11 +384,11 @@
    "wiki_key": "roadmap-snapshot/2026-08-06_v0.4.0-release"
   },
   {
-   "banner": "> **Current** \u2014 this is the living version. Historical snapshots are linked from [[Index-Releases]].",
+   "banner": "> **Current** : this is the living version. Historical snapshots are linked from [[Index-Releases]].",
    "frozen": false,
    "page_name": "AGER-Specification",
    "render": "doc+banner",
-   "render_hash": "0189eaadb875",
+   "render_hash": "aca907ceb675",
    "source": "docs/AGER_SPEC.md",
    "source_hash": "305fec27837c",
    "title": "AGER Specification v0.3.0",

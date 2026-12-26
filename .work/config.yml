@@ -34,4 +34,4 @@ paths:
 # work_item_fields:
 #   severity: on
 #   risk: off
-installed: 0.22.0
+installed: 0.25.3
